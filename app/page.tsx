@@ -67,19 +67,19 @@ export default function Home() {
                 We run events and activities to support kids, their siblings, parents and carers in a
                 friendly and safe environment.
               </p>
-            {/* Donate is the highlighted primary CTA; Sign in sits below as a quieter
+              {/* Sign in is the highlighted primary CTA; Donate sits below as a quieter
                 outline button of the exact same size and placement. */}
             <Link
-              href="/donate"
+              href="/login"
               className="btn-primary mx-auto mt-6 block w-[60%] max-w-xs rounded-[var(--radius-md)] py-2.5 text-center text-sm font-semibold"
             >
-              Donate
+              Sign in
             </Link>
             <Link
-              href="/login"
+              href="/donate"
               className="mx-auto mt-3 block w-[60%] max-w-xs rounded-[var(--radius-md)] border border-[var(--color-primary)] bg-white py-2.5 text-center text-sm font-semibold text-[var(--color-primary)] transition hover:bg-[var(--color-sand)]"
             >
-              Sign in
+              Donate
             </Link>
 
             </div>
